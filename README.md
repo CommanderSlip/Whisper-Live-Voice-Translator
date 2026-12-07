@@ -26,4 +26,4 @@
 Get the latest version of the application, check changelogs, and download pre-built binaries from the official releases page:
 
 👉 **[Download from Releases](../../releases)**
-                                                               
+                                                                
